@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title>Kichwa Repair Technology | Fast Phone Repair in Nairobi</title>
+    <meta content="Kichwa Repair Technology provides fast, reliable phone and tablet repairs in Nairobi. Screens, batteries, charging ports, data recovery, and more." name="description"/>
+    <!-- Open Graph -->
+    <meta content="Kichwa Repair Technology" property="og:title"/>
+    <meta content="Fast, reliable phone &amp; tablet repair in Nairobi. Book now on WhatsApp." property="og:description"/>
+    <meta content="website" property="og:type"/>
+    <meta content="/og-image.jpg" property="og:image"/>
+    <meta content="https://example.com" property="og:url"/>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#ecf5ff',
+                  100: '#d6eaff',
+                  200: '#a6d4ff',
+                  300: '#6bb8ff',
+                  400: '#3399ff',
+                  500: '#004aad', /* blue */
+                  600: '#06905a', /* green accent */
+                  700: '#056f46',
+                  800: '#05593a',
+                  900: '#064a32',
+                }
+              }
+            }
+          }
+        }
+    </script>
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Favicon -->
+    <link href="/favicon.ico" rel="icon"/>
+    <style>
+        html { scroll-behavior: smooth; }
+        input[type=number]::-webkit-outer-spin-button,
+        input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+        
+        /* Custom animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #004aad 0%, #06905a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+    <!-- Top Bar -->
+    <div class="bg-brand-900 text-white text-sm">
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+            <p class="opacity-90">Open Mon–Sat • 9:00–18:00</p>
+            <div class="flex items-center gap-4">
+                <a class="hover:underline" href="tel:0701581233">Call: 0701581233</a>
+                <a class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white px-3 py-1.5 rounded-lg transition-colors" href="https://wa.me/254701581233">
+                    <i data-feather="message-circle" class="w-4 h-4"></i>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Nav -->
+    <header class="bg-white sticky top-0 z-40 border-b border-gray-200/80 backdrop-blur supports-backdrop-blur:bg-white/80">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a class="flex items-center gap-3" href="#">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-600 flex items-center justify-center text-white font-bold text-xl">KR</div>
+                <div>
+                    <p class="font-bold leading-tight">Kichwa Repair Technology</p>
+                    <p class="text-xs text-gray-500 -mt-0.5">Fast • Honest • Affordable</p>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm">
+                <a class="hover:text-brand-700 transition-colors" href="#services">Services</a>
+                <a class="hover:text-brand-700 transition-colors" href="#pricing">Pricing</a>
+                <a class="hover:text-brand-700 transition-colors" href="#reviews">Reviews</a>
+                <a class="hover:text-brand-700 transition-colors" href="#contact">Contact</a>
+                <a class="hover:text-brand-700 transition-colors" href="#faq">FAQ</a>
+            </nav>
+            <div class="md:hidden">
+                <button aria-label="Open Menu" class="p-2 rounded-xl border border-gray-200" id="menuBtn">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden border-t border-gray-200 bg-white" id="mobileMenu">
+            <div class="max-w-7xl mx-auto px-4 py-4 grid gap-4 text-sm">
+                <a class="hover:text-brand-700 transition-colors" href="#services">Services</a>
+                <a class="hover:text-brand-700 transition-colors" href="#pricing">Pricing</a>
+                <a class="hover:text-brand-700 transition-colors" href="#reviews">Reviews</a>
+                <a class="hover:text-brand-700 transition-colors" href="#contact">Contact</a>
+                <a class="hover:text-brand-700 transition-colors" href="#faq">FAQ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-900 via-brand-700 to-emerald-500 opacity-90"></div>
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute -top-10 -right-10 w-96 h-96 bg-white rounded-full opacity-20"></div>
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-white rounded-full opacity-10"></div>
+            <div class="absolute bottom-0 right-1/4 w-80 h-80 bg-white rounded-full opacity-15"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 py-24 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="text-white" data-aos="fade-right" data-aos-duration="800">
+                <h1 class="text-4xl lg:text-5xl font-extrabold leading-tight">
+                    Fast, Honest Phone Repair in <span class="gradient-text">Nairobi</span>
+                </h1>
+                <p class="mt-4 text-lg text-white/90 max-w-xl">
+                    Screens, batteries, charging ports, water damage, data recovery &amp; more. Same‑day fixes by certified technicians.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a class="inline-flex items-center gap-2 bg-white text-brand-900 px-5 py-3 rounded-2xl font-semibold shadow hover:shadow-md transition-all" href="https://wa.me/254701581233">
+                        Book on WhatsApp
+                        <i data-feather="message-circle" class="w-5 h-5"></i>
+                    </a>
+                    <a class="inline-flex items-center gap-2 border border-white/30 text-white px-5 py-3 rounded-2xl font-semibold hover:bg-white/10 transition-all" href="#pricing">
+                        See Pricing
+                        <i data-feather="arrow-down" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <div class="mt-8 flex items-center gap-6 text-sm text-white/90">
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-300"></span>Same‑day service</div>
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-300"></span>Genuine parts</div>
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-300"></span>90‑day warranty</div>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur rounded-3xl border border-white/20 p-6 float-animation" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                <div class="bg-white rounded-2xl p-6 shadow-xl">
+                    <h3 class="text-lg font-semibold">Get a Quick Quote</h3>
+                    <p class="text-sm text-gray-500">We'll reply on WhatsApp within minutes.</p>
+                    <form class="mt-4 grid gap-3" data-netlify="true" method="POST" name="quote">
+                        <input name="form-name" type="hidden" value="quote"/>
+                        <div>
+                            <label class="text-sm text-gray-600">Your Name</label>
+                            <input class="w-full mt-1 px-3 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-400 transition-all" name="name" placeholder="John Doe" required=""/>
+                        </div>
+                        <div>
+                            <label class="text-sm text-gray-600">Phone / WhatsApp</label>
+                            <input class="w-full mt-1 px-3 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-400 transition-all" name="phone" placeholder="07xx xxx xxx" required=""/>
+                        </div>
+                        <div>
+                            <label class="text-sm text-gray-600">Device &amp; Issue</label>
+                            <textarea class="w-full mt-1 px-3 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-400 transition-all" name="issue" placeholder="iPhone 11 – cracked screen" rows="3"></textarea>
+                        </div>
+                        <button class="mt-2 inline-flex justify-center items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white px-5 py-3 rounded-xl font-semibold transition-all" type="submit">
+                            Request Quote
+                            <i data-feather="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-16" id="services">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="800">
+                    <h2 class="text-3xl font-extrabold">Repairs that keep you moving</h2>
+                    <p class="mt-3 text-gray-600 max-w-prose">We service popular brands (Apple, Samsung, Tecno, Infinix, Oppo, Xiaomi, Huawei &amp; more). Drop‑off at the shop or request on‑site service for bulk/urgent jobs.</p>
+                    <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
+                        <li class="flex items-center gap-3 bg-white border rounded-2xl p-3 shadow-sm service-card">
+                            <span class="w-8 h-8 rounded-xl bg-brand-100 flex items-center justify-center">
+                                <i data-feather="tool" class="w-4 h-4 text-brand-600"></i>
+                            </span>
+                            Screens &amp; glass
+                        </li>
+                        <li class="flex items-center gap-3 bg-white border rounded-2xl p-3 shadow-sm service-card">
+                            <span class="w-8 h-8 rounded-xl bg-brand-100 flex items-center justify-center">
+                                <i data-feather="battery" class="w-4 h-4 text-brand-600"></i>
+                            </span>
+                            Battery replacement
+                        </li>
+                        <li class="flex items-center gap-3 bg-white border rounded-2xl p-3 shadow-sm service-card">
+                            <span class="w-8 h-8 rounded-xl bg-brand-100 flex items-center justify-center">
+                                <i data-feather="zap" class="w-4 h-4 text-brand-600"></i>
+                            </span>
+                            Charging &amp; ports
+                        </li>
+                        <li class="flex items-center gap-3 bg-white border rounded-2xl p-3 shadow-sm service-card">
+                            <span class="w-8 h-8 rounded-xl bg-brand-100 flex items-center justify-center">
+                                <i data-feather="droplet" class="w-4 h-4 text-brand-600"></i>
+                            </span>
+                            Water damage
+                        </li>
+                        <li class="flex items-center gap-3 bg-white border rounded-2xl p-3 shadow-sm service-card">
+                            <span class="w-8 h-8 rounded-xl bg-brand-100 flex items-center justify-center">
+                                <i data-feather="hard-drive" class="w-4 h-4 text-brand-600"></i>
+                            </span>
+                            Data recovery
+                        </li>
+                        <li class="flex items-center gap-3 bg-white border rounded-2xl p-3 shadow-sm service-card">
+                            <span class="w-8 h-8 rounded-xl bg-brand-100 flex items-center justify-center">
+                                <i data-feather="cpu" class="w-4 h-4 text-brand-600"></i>
+                            </span>
+                            Software &amp; unlock
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gradient-to-br from-white to-gray-50 border rounded-3xl p-6 shadow-sm" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <h3 class="text-lg font-semibold">Business Accounts</h3>
+                    <p class="text-gray-600">Keep your team online. Priority support, monthly billing, and device protection for SMEs, schools, and creators.</p>
+                    <div class="mt-4 grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 border rounded-2xl bg-white service-card">
+                            <i data-feather="truck" class="w-6 h-6 text-brand-600 mb-2"></i>
+                            <p class="font-semibold">Pickup &amp; Delivery</p>
+                            <p class="text-sm text-gray-600">Same‑day within Nairobi on request.</p>
+                        </div>
+                        <div class="p-4 border rounded-2xl bg-white service-card">
+                            <i data-feather="percent" class="w-6 h-6 text-brand-600 mb-2"></i>
+                            <p class="font-semibold">Bulk Discounts</p>
+                            <p class="text-sm text-gray-600">Save on 5+ devices per month.</p>
+                        </div>
+                        <div class="p-4 border rounded-2xl bg-white service-card">
+                            <i data-feather="file-text" class="w-6 h-6 text-brand-600 mb-2"></i>
+                            <p class="font-semibold">Warranty Tracking</p>
+                            <p class="text-sm text-gray-600">Digital receipts &amp; part logs.</p>
+                        </div>
+                        <div class="p-4 border rounded-2xl bg-white service-card">
+                            <i data-feather="users" class="w-6 h-6 text-brand-600 mb-2"></i>
+                            <p class="font-semibold">On‑site Support</p>
+                            <p class="text-sm text-gray-600">For VIP or urgent cases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-16 bg-white" id="pricing">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="lg:flex items-end justify-between gap-12">
+                <div data-aos="fade-right" data-aos-duration="800">
+                    <h2 class="text-3xl font-extrabold">Transparent pricing</h2>
+                    <p class="mt-3 text-gray-600 max-w-prose">Parts quality and model affect price. These are typical ranges. Ask for an exact quote.</p>
+                </div>
+                <a class="inline-flex items-center gap-2 mt-6 lg:mt-0 bg-brand-600 hover:bg-brand-500 text-white px-5 py-3 rounded-xl font-semibold transition-all" href="https://wa.me/254701581233" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    Get a WhatsApp Quote
+                    <i data-feather="message-circle" class="w-4 h-4"></i>
+                </a>
+            </div>
+            <div class="mt-8 grid md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="border rounded-3xl p-6 shadow-sm bg-gradient-to-b from-gray-50 to-white service-card" data-aos="fade-up" data-aos-duration="800">
+                    <i data-feather="smartphone" class="w-8 h-8 text-brand-600 mb-2"></i>
+                    <p class="text-sm uppercase tracking-wide text-gray-500">Screens</p>
+                    <h3 class="text-2xl font-bold mt-1">KSh 2,500 – 18,000</h3>
+                    <p class="text-sm text-gray-600 mt-2">Genuine &amp; premium aftermarket available.</p>
+                    <ul class="mt-4 text-sm space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            iPhone: KSh 6,500–18,000
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Samsung/OLED: KSh 7,000–16,000
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Tecno/Infinix/Xiaomi: KSh 2,500–9,500
+                        </li>
+                    </ul>
+                </div>
+                <!-- Card 2 -->
+                <div class="border rounded-3xl p-6 shadow-sm bg-gradient-to-b from-gray-50 to-white service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <i data-feather="battery" class="w-8 h-8 text-brand-600 mb-2"></i>
+                    <p class="text-sm uppercase tracking-wide text-gray-500">Batteries</p>
+                    <h3 class="text-2xl font-bold mt-1">KSh 1,800 – 8,000</h3>
+                    <p class="text-sm text-gray-600 mt-2">High‑cycle cells with 90‑day warranty.</p>
+                    <ul class="mt-4 text-sm space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            iPhone: KSh 3,500–6,500
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Samsung: KSh 3,000–7,000
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Other Android: KSh 1,800–4,500
+                        </li>
+                    </ul>
+                </div>
+                <!-- Card 3 -->
+                <div class="border rounded-3xl p-6 shadow-sm bg-gradient-to-b from-gray-50 to-white service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <i data-feather="settings" class="w-8 h-8 text-brand-600 mb-2"></i>
+                    <p class="text-sm uppercase tracking-wide text-gray-500">Charging &amp; Others</p>
+                    <h3 class="text-2xl font-bold mt-1">KSh 1,500 – 7,500</h3>
+                    <p class="text-sm text-gray-600 mt-2">Ports, speakers, mics, cameras, buttons.</p>
+                    <ul class="mt-4 text-sm space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Charging port: KSh 2,500–5,500
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Back camera: KSh 3,500–7,500
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-feather="check" class="w-4 h-4 text-emerald-500"></i>
+                            Speaker/Mic: KSh 1,500–3,500
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 mt-4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">Prices are estimates. Final quote shared after diagnosis. Bulk &amp; student discounts available.</p>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="py-16 bg-gray-50" id="reviews">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <h2 class="text-3xl font-extrabold" data-aos="fade-right" data-aos-duration="800">What customers say</h2>
+                <a class="text-sm text-brand-700 hover:underline transition-colors" href="#contact" data-aos="fade-left" data-aos-duration="800">Leave a review</a>
+            </div>
+            <div class="mt-8 grid md:grid-cols-3 gap-6">
+                <figure class="bg-white border rounded-3xl p-6 shadow-sm service-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center">
+                            <i data-feather="user" class="w-5 h-5 text-brand-600"></i>
+                        </div>
+                        <div class="ml-3">
+                            <div class="flex text-amber-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-700">"Cracked my screen in the morning, fixed by lunch. Honest pricing."</blockquote>
+                    <figcaption class="mt-4 text-sm text-gray-500">— Mercy W.</figcaption>
+                </figure>
+                <figure class="bg-white border rounded-3xl p-6 shadow-sm service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center">
+                            <i data-feather="user" class="w-5 h-5 text-brand-600"></i>
+                        </div>
+                        <div class="ml-3">
+                            <div class="flex text-amber-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-700">"They recovered my photos after water damage. Lifesavers!"</blockquote>
+                    <figcaption class="mt-4 text-sm text-gray-500">— Brian K.</figcaption>
+                </figure>
+                <figure class="bg-white border rounded-3xl p-6 shadow-sm service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center">
+                            <i data-feather="user" class="w-5 h-5 text-brand-600"></i>
+                        </div>
+                        <div class="ml-3">
+                            <div class="flex text-amber-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-700">"Booked on WhatsApp. Super smooth, great communication."</blockquote>
+                    <figcaption class="mt-4 text-sm text-gray-500">— Amina A.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-white" id="faq">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-extrabold" data-aos="fade-right" data-aos-duration="800">Frequently asked questions</h2>
+            <div class="mt-8 grid md:grid-cols-2 gap-6">
+                <details class="bg-gray-50 border rounded-2xl p-5 service-card" data-aos="fade-up" data-aos-duration="800">
+                    <summary class="font-semibold cursor-pointer flex items-center justify-between">
+                        How long do repairs take?
+                        <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </summary>
+                    <p class="mt-2 text-gray-600">Most screen and battery jobs take 1–3 hours. Complex issues (board level, water damage) may take 24–72 hours.</p>
+                </details>
+                <details class="bg-gray-50 border rounded-2xl p-5 service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <summary class="font-semibold cursor-pointer flex items-center justify-between">
+                        Do you offer warranty?
+                        <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </summary>
+                    <p class="mt-2 text-gray-600">Yes, we provide a 90‑day limited warranty on parts &amp; labour. Physical damage and liquid exposure not covered.</p>
+                </details>
+                <details class="bg-gray-50 border rounded-2xl p-5 service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <summary class="font-semibold cursor-pointer flex items-center justify-between">
+                        Can you come to me?
+                        <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </summary>
+                    <p class="mt-2 text-gray-600">Yes. On‑site repairs available for select issues within Nairobi. Call or WhatsApp to schedule.</p>
+                </details>
+                <details class="bg-gray-50 border rounded-2xl p-5 service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <summary class="font-semibold cursor-pointer flex items-center justify-between">
+                        What parts do you use?
+                        <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </summary>
+                    <p class="mt-2 text-gray-600">We offer genuine or premium aftermarket options depending on your budget and device model.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-16" id="contact">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-10 items-start">
+                <div class="bg-white border rounded-3xl p-8 shadow-sm" data-aos="fade-right" data-aos-duration="800">
+                    <h2 class="text-2xl font-bold">Visit or Contact Us</h2>
+                    <p class="mt-2 text-gray-600">Embakasi / Mlolongo area • Nairobi</p>
+                    <div class="mt-6 space-y-3 text-sm">
+                        <p class="flex items-center gap-2">
+                            <i data-feather="phone" class="w-4 h-4 text-brand-600"></i>
+                            <span class="font-semibold">Phone:</span> 
+                            <a class="text-brand-700 hover:underline" href="tel:0701581233">0701581233</a>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-feather="message-circle" class="w-4 h-4 text-brand-600"></i>
+                            <span class="font-semibold">WhatsApp:</span> 
+                            <a class="text-brand-700 hover:underline" href="https://wa.me/254701581233">Chat now</a>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-feather="mail" class="w-4 h-4 text-brand-600"></i>
+                            <span class="font-semibold">Email:</span> 
+                            <a class="text-brand-700 hover:underline" href="mailto:hello@kichwarepair.co.ke">hello@kichwarepair.co.ke</a>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-feather="clock" class="w-4 h-4 text-brand-600"></i>
+                            <span class="font-semibold">Hours:</span> Mon–Sat 9:00–18:00 • Sun by appointment
+                        </p>
+                    </div>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <a class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white px-5 py-3 rounded-xl font-semibold transition-all" href="https://wa.me/254701581233">
+                            Book on WhatsApp
+                            <i data-feather="message-circle" class="w-4 h-4"></i>
+                        </a>
+                        <a class="inline-flex items-center gap-2 border border-gray-300 px-5 py-3 rounded-xl font-semibold hover:bg-gray-50 transition-all" href="tel:0701581233">
+                            Call Now
+                            <i data-feather="phone" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white border rounded-3xl p-2 shadow-sm overflow-hidden" data-aos="fade-left" data-aos-duration="800">
+                    <!-- Replace src with your map embed link -->
+                    <iframe allowfullscreen="" class="w-full h-80 rounded-2xl" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.896186332614!2d36.823!3d-1.286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMcKwMTcnMDkuNiJTIDM2wrA0OScyOC4yIkU!5e0!3m2!1sen!2ske!4v0000000000000"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 border-t">
+        <div class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8">
+            <div data-aos="fade-up" data-aos-duration="800">
+                <p class="font-bold">Kichwa Repair Technology</p>
+                <p class="text-sm text-gray-600 mt-2">Trusted phone &amp; tablet repairs in Nairobi. Same‑day service, genuine parts, and a friendly team.</p>
+                <div class="mt-4 flex gap-3">
+                    <a href="#" class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                        <i data-feather="facebook" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                        <i data-feather="instagram" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                        <i data-feather="twitter" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+            <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                <p class="font-semibold">Quick Links</p>
+                <ul class="mt-2 text-sm space-y-2">
+                    <li><a class="hover:underline transition-colors" href="#services">Services</a></li>
+                    <li><a class="hover:underline transition-colors" href="#pricing">Pricing</a></li>
+                    <li><a class="hover:underline transition-colors" href="#reviews">Reviews</a></li>
+                    <li><a class="hover:underline transition-colors" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                <p class="font-semibold">Powered by</p>
+                <div class="mt-2 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gray-900 text-white flex items-center justify-center font-bold">RA</div>
+                    <div>
+                        <p class="font-semibold">Reboot Africa</p>
+                        <p class="text-xs text-gray-600">Web • Internet • Training</p>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-500 mt-3">© <span id="year"></span> Kichwa Repair Technology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Kichwa Repair Technology",
+        "image": "https://example.com/og-image.jpg",
+        "@id": "",
+        "url": "https://example.com",
+        "telephone": "0701581233",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Nairobi",
+            "addressRegion": "Nairobi",
+            "addressCountry": "KE"
+        },
+        "openingHours": "Mo-Sa 09:00-18:00",
+        "sameAs": [
+            "https://instagram.com/yourhandle",
+            "https://facebook.com/yourhandle"
+        ]
+    }
+    </script>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // Year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Animate details arrows
+        document.querySelectorAll('details').forEach(detail => {
+            detail.addEventListener('toggle', function() {
+                const icon = this.querySelector('i');
+                if (this.open) {
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
