@@ -9,8 +9,8 @@
     <meta content="Kichwa Repair Technology" property="og:title"/>
     <meta content="Fast, reliable phone &amp; tablet repair in Nairobi. Book now on WhatsApp." property="og:description"/>
     <meta content="website" property="og:type"/>
-    <meta content="/og-image.jpg" property="og:image"/>
-    <meta content="https://example.com" property="og:url"/>
+    <meta content="https://kichwarepair.co.ke/og-image.jpg" property="og:image"/>
+    <meta content="https://kichwarepair.co.ke" property="og:url"/>
     <!-- Tailwind CSS (CDN) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -424,7 +424,7 @@
                         Do you offer warranty?
                         <i data-feather="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
                     </summary>
-                    <p class="mt-2 text-gray-600">Yes, we provide a 90‑day limited warranty on parts &amp; labour. Physical damage and liquid exposure not covered.</p>
+                    <p class="mt-2 text-gray-600">Yes, we provide a 90‑day limited warranty on parts &amp; labour. Physical damage and liquid exposure are not covered.</p>
                 </details>
                 <details class="bg-gray-50 border rounded-2xl p-5 service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
                     <summary class="font-semibold cursor-pointer flex items-center justify-between">
@@ -538,9 +538,9 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Kichwa Repair Technology",
-        "image": "https://example.com/og-image.jpg",
+        "image": "https://kichwarepair.co.ke/og-image.jpg",
         "@id": "",
-        "url": "https://example.com",
+        "url": "https://kichwarepair.co.ke",
         "telephone": "0701581233",
         "address": {
             "@type": "PostalAddress",
@@ -548,11 +548,7 @@
             "addressRegion": "Nairobi",
             "addressCountry": "KE"
         },
-        "openingHours": "Mo-Sa 09:00-18:00",
-        "sameAs": [
-            "https://instagram.com/yourhandle",
-            "https://facebook.com/yourhandle"
-        ]
+        "openingHours": "Mo-Sa 09:00-18:00"
     }
     </script>
 
@@ -580,12 +576,11 @@
         // Animate details arrows
         document.querySelectorAll('details').forEach(detail => {
             detail.addEventListener('toggle', function() {
-                const icon = this.querySelector('i');
-                if (this.open) {
-                    icon.style.transform = 'rotate(180deg)';
-                } else {
-                    icon.style.transform = 'rotate(0deg)';
+                const icon = this.querySelector('svg');
+                if (!icon) {
+                    return;
                 }
+                icon.style.transform = this.open ? 'rotate(180deg)' : 'rotate(0deg)';
             });
         });
     </script>
